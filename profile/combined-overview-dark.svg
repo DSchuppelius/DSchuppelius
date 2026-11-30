@@ -12,16 +12,16 @@
 
   <text x="25" y="84" class="label accent">★</text>
   <text x="47" y="84" class="label">Total Stars:</text>
-  <text x="455" y="84" text-anchor="end" class="value">17</text>
+  <text x="455" y="84" text-anchor="end" class="value">18</text>
 
   <text x="47" y="108" class="muted">Personal:</text>
   <text x="220" y="108" text-anchor="end" class="value">4</text>
   <text x="270" y="108" class="muted">Business:</text>
-  <text x="455" y="108" text-anchor="end" class="value">13</text>
+  <text x="455" y="108" text-anchor="end" class="value">14</text>
 
   <text x="25" y="139" class="label accent">◉</text>
   <text x="47" y="139" class="label">Repositories:</text>
-  <text x="220" y="139" text-anchor="end" class="value">27</text>
+  <text x="220" y="139" text-anchor="end" class="value">28</text>
   <text x="270" y="139" class="label">Forks:</text>
   <text x="455" y="139" text-anchor="end" class="value">7</text>
 
